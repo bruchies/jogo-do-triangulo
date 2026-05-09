@@ -1,0 +1,3 @@
+/Users/I760164/Unisinos/M2_Atividade_Vivencial_Bruna_Chies/build/CMakeFiles/triangulos.dir
+/Users/I760164/Unisinos/M2_Atividade_Vivencial_Bruna_Chies/build/CMakeFiles/edit_cache.dir
+/Users/I760164/Unisinos/M2_Atividade_Vivencial_Bruna_Chies/build/CMakeFiles/rebuild_cache.dir
